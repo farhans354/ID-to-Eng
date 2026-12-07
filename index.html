@@ -127,11 +127,12 @@
       note.textContent = '';
 
       const instructions = {
-        prompt: "Translate the user's Indonesian text into a concise, direct, token-efficient English prompt optimized for AI or coding tasks. Keep 100% of the original intent and technical constraints without fluff. Output ONLY the English translation, followed by a separator '---' and a brief Indonesian back-translation so the user knows the exact meaning.",
-        chat: "Translate the user's Indonesian text into short, natural, casual everyday English suitable for Discord, Slack, or chat. Keep it brief and accurate to the original meaning. Output ONLY the English chat message, followed by '---' and a brief Indonesian back-translation.",
-        formal: "Translate the user's Indonesian text into concise, polite, professional English for work emails or messages. Preserve the exact meaning. Output ONLY the English text, followed by '---' and a brief Indonesian back-translation.",
-        check: "Fix the grammar and natural phrasing of the user's English text (or translate if it's Indonesian) to be clear and concise. Output the corrected English first, followed by '---' and an explanation in Indonesian of what was fixed and its exact meaning."
-      };
+  prompt: "Translate the user's Indonesian text into clear, precise English optimized for AI or coding prompts. Keep 100% of the original meaning, nuances, qualifiers (such as 'potentially', 'around', 'if possible'), and technical constraints without omitting any details or adding fluff. Output ONLY the English translation, followed by a separator '---' and a brief Indonesian back-translation so the user can verify no meaning was lost.",
+  chat: "Translate the user's Indonesian text into short, natural, casual everyday English suitable for Discord, Slack, or chat. Keep it brief and accurate to the original meaning. Output ONLY the English chat message, followed by '---' and a brief Indonesian back-translation.",
+  formal: "Translate the user's Indonesian text into concise, polite, professional English for work emails or messages. Preserve the exact meaning. Output ONLY the English text, followed by '---' and a brief Indonesian back-translation.",
+  check: "Fix the grammar and natural phrasing of the user's English text (or translate if it's Indonesian) to be clear and concise. Output the corrected English first, followed by '---' and an explanation in Indonesian of what was fixed and its exact meaning."
+};
+
 
       try {
         const res = await fetch(GROQ_ENDPOINT, {
